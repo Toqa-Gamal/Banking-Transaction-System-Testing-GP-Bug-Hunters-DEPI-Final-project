@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Demo Web Shop - Member 2 Automation Suite"
+       parallel="none"
+       configfailurepolicy="continue"
+       verbose="2">
+
+    <test name="REQ-FUN-04 - Catalog Sorting and Display"
+          preserve-order="true">
+
+        <classes>
+            <class name="tests.CatalogTest"/>
+        </classes>
+
+    </test>
+
+    <test name="REQ-FUN-05 - Search and Advanced Search"
+          preserve-order="true">
+
+        <classes>
+            <class name="tests.SearchTest"/>
+        </classes>
+
+    </test>
+
+</suite>

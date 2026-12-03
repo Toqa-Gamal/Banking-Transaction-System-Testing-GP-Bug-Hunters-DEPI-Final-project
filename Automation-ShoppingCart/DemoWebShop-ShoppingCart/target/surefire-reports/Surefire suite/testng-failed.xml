@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="test.ShoppingCartTest">
+        <methods>
+          <include name="SCRUM_95_updateQuantityNegativeNumber"/>
+          <include name="finish"/>
+          <include name="SCRUM_96_updateQuantityAlphabeticCharacters"/>
+          <include name="start"/>
+          <include name="SCRUM_103_applyValidGiftCardCode"/>
+          <include name="SCRUM_100_applyValidCouponCode"/>
+          <include name="SCRUM_112_estimateShippingWithEmptyZip"/>
+          <include name="SCRUM_106_estimateShippingWithoutCountry"/>
+        </methods>
+      </class> <!-- test.ShoppingCartTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

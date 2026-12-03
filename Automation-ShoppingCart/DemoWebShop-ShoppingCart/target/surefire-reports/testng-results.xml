@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="26" passed="20" failed="4" skipped="2">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-02T19:36:53 EET" name="Surefire suite" finished-at="2026-12-02T19:41:48 EET" duration-ms="294754">
+    <groups>
+    </groups>
+    <test started-at="2026-12-02T19:36:53 EET" name="Surefire test" finished-at="2026-12-02T19:41:48 EET" duration-ms="294754">
+      <class name="test.ShoppingCartTest">
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:36:53 EET" name="start" finished-at="2026-12-02T19:37:01 EET" duration-ms="7883" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_100_applyValidCouponCode()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:01 EET" name="SCRUM_100_applyValidCouponCode" description="SCRUM-100 | User applies a valid discount coupon code" finished-at="2026-12-02T19:37:01 EET" duration-ms="5" status="SKIP">
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Blocked: No public active discount coupon code is available on DemoWebShop]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Blocked: No public active discount coupon code is available on DemoWebShop
+at test.ShoppingCartTest.SCRUM_100_applyValidCouponCode(ShoppingCartTest.java:232)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_100_applyValidCouponCode -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:01 EET" name="finish" finished-at="2026-12-02T19:37:02 EET" duration-ms="532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:02 EET" name="start" finished-at="2026-12-02T19:37:08 EET" duration-ms="5953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_101_applyInvalidCouponCode()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:08 EET" name="SCRUM_101_applyInvalidCouponCode" description="SCRUM-101 | User enters an invalid discount coupon code" finished-at="2026-12-02T19:37:13 EET" duration-ms="5162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_101_applyInvalidCouponCode -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:13 EET" name="finish" finished-at="2026-12-02T19:37:13 EET" duration-ms="581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:13 EET" name="start" finished-at="2026-12-02T19:37:19 EET" duration-ms="5661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_102_submitEmptyCouponField()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:19 EET" name="SCRUM_102_submitEmptyCouponField" description="SCRUM-102 | User submits empty discount coupon field" finished-at="2026-12-02T19:37:24 EET" duration-ms="5118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_102_submitEmptyCouponField -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:24 EET" name="finish" finished-at="2026-12-02T19:37:25 EET" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:25 EET" name="start" finished-at="2026-12-02T19:37:30 EET" duration-ms="5720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_103_applyValidGiftCardCode()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:30 EET" name="SCRUM_103_applyValidGiftCardCode" description="SCRUM-103 | User applies a valid gift card code" finished-at="2026-12-02T19:37:30 EET" duration-ms="1" status="SKIP">
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Blocked: No public active gift card code is available on DemoWebShop]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Blocked: No public active gift card code is available on DemoWebShop
+at test.ShoppingCartTest.SCRUM_103_applyValidGiftCardCode(ShoppingCartTest.java:282)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_103_applyValidGiftCardCode -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:30 EET" name="finish" finished-at="2026-12-02T19:37:31 EET" duration-ms="507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:31 EET" name="start" finished-at="2026-12-02T19:37:37 EET" duration-ms="5729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_104_applyInvalidGiftCardCode()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:37 EET" name="SCRUM_104_applyInvalidGiftCardCode" description="SCRUM-104 | User enters an invalid gift card code" finished-at="2026-12-02T19:37:42 EET" duration-ms="5721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_104_applyInvalidGiftCardCode -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:42 EET" name="finish" finished-at="2026-12-02T19:37:43 EET" duration-ms="612" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:43 EET" name="start" finished-at="2026-12-02T19:37:48 EET" duration-ms="5493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_105_estimateShippingValidLocation()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:48 EET" name="SCRUM_105_estimateShippingValidLocation" description="SCRUM-105 | User estimates shipping with valid Country, State, and ZIP code" finished-at="2026-12-02T19:37:55 EET" duration-ms="6319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_105_estimateShippingValidLocation -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:55 EET" name="finish" finished-at="2026-12-02T19:37:55 EET" duration-ms="600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:37:55 EET" name="start" finished-at="2026-12-02T19:38:01 EET" duration-ms="5969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_106_estimateShippingWithoutCountry()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:01 EET" name="SCRUM_106_estimateShippingWithoutCountry" description="SCRUM-106 | User estimates shipping without selecting a Country" finished-at="2026-12-02T19:38:07 EET" duration-ms="5226" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Validation error should ask the user to select a Country expected [true] but found [false],
+No shipping options should be displayed when Country is unselected expected [0] but found [4]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Validation error should ask the user to select a Country expected [true] but found [false],
+No shipping options should be displayed when Country is unselected expected [0] but found [4]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at test.ShoppingCartTest.SCRUM_106_estimateShippingWithoutCountry(ShoppingCartTest.java:349)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_106_estimateShippingWithoutCountry -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:07 EET" name="finish" finished-at="2026-12-02T19:38:07 EET" duration-ms="560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:07 EET" name="start" finished-at="2026-12-02T19:38:14 EET" duration-ms="6497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_107_checkoutWithoutTermsOfService()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:14 EET" name="SCRUM_107_checkoutWithoutTermsOfService" description="SCRUM-107 | User clicks Checkout without accepting Terms of service" finished-at="2026-12-02T19:38:18 EET" duration-ms="4463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_107_checkoutWithoutTermsOfService -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:18 EET" name="finish" finished-at="2026-12-02T19:38:19 EET" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:19 EET" name="start" finished-at="2026-12-02T19:38:25 EET" duration-ms="5983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_108_checkoutWithTermsAsLoggedInUser()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:25 EET" name="SCRUM_108_checkoutWithTermsAsLoggedInUser" description="SCRUM-108 | User clicks Checkout after accepting Terms of service as a logged-in user" finished-at="2026-12-02T19:38:34 EET" duration-ms="9603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_108_checkoutWithTermsAsLoggedInUser -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:34 EET" name="finish" finished-at="2026-12-02T19:38:36 EET" duration-ms="2140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:36 EET" name="start" finished-at="2026-12-02T19:38:42 EET" duration-ms="6051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_109_checkoutWithTermsAsGuestUser()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:42 EET" name="SCRUM_109_checkoutWithTermsAsGuestUser" description="SCRUM-109 | User clicks Checkout after accepting Terms of service as a guest user" finished-at="2026-12-02T19:38:47 EET" duration-ms="4935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_109_checkoutWithTermsAsGuestUser -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:47 EET" name="finish" finished-at="2026-12-02T19:38:48 EET" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:48 EET" name="start" finished-at="2026-12-02T19:38:54 EET" duration-ms="5859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_110_addSameProductTwice()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:54 EET" name="SCRUM_110_addSameProductTwice" description="SCRUM-110 | User adds the same product to cart again" finished-at="2026-12-02T19:38:58 EET" duration-ms="4698" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_110_addSameProductTwice -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:58 EET" name="finish" finished-at="2026-12-02T19:38:59 EET" duration-ms="598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:38:59 EET" name="start" finished-at="2026-12-02T19:39:05 EET" duration-ms="5642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_111_submitEmptyGiftCardField()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:05 EET" name="SCRUM_111_submitEmptyGiftCardField" description="SCRUM-111 | User submits empty Gift Cards field" finished-at="2026-12-02T19:39:10 EET" duration-ms="4784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_111_submitEmptyGiftCardField -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:10 EET" name="finish" finished-at="2026-12-02T19:39:10 EET" duration-ms="564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:10 EET" name="start" finished-at="2026-12-02T19:39:16 EET" duration-ms="5592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_112_estimateShippingWithEmptyZip()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:16 EET" name="SCRUM_112_estimateShippingWithEmptyZip" description="SCRUM-112 | User estimates shipping with Country selected and empty ZIP code" finished-at="2026-12-02T19:39:21 EET" duration-ms="5779" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Validation error should ask the user to enter a ZIP / postal code expected [true] but found [false],
+No shipping options should be displayed when ZIP is empty expected [0] but found [4]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Validation error should ask the user to enter a ZIP / postal code expected [true] but found [false],
+No shipping options should be displayed when ZIP is empty expected [0] but found [4]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at test.ShoppingCartTest.SCRUM_112_estimateShippingWithEmptyZip(ShoppingCartTest.java:460)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_112_estimateShippingWithEmptyZip -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:21 EET" name="finish" finished-at="2026-12-02T19:39:22 EET" duration-ms="570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:22 EET" name="start" finished-at="2026-12-02T19:39:28 EET" duration-ms="5571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_113_checkRemoveWithoutClickingUpdateCart()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:28 EET" name="SCRUM_113_checkRemoveWithoutClickingUpdateCart" description="SCRUM-113 | User checks Remove checkbox without clicking Update shopping cart" finished-at="2026-12-02T19:39:33 EET" duration-ms="5625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_113_checkRemoveWithoutClickingUpdateCart -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:33 EET" name="finish" finished-at="2026-12-02T19:39:34 EET" duration-ms="592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:34 EET" name="start" finished-at="2026-12-02T19:39:39 EET" duration-ms="5385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_88_openEmptyShoppingCart()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:39 EET" name="SCRUM_88_openEmptyShoppingCart" description="SCRUM-88 | User opens shopping cart when cart is empty" finished-at="2026-12-02T19:39:40 EET" duration-ms="886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_88_openEmptyShoppingCart -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:40 EET" name="finish" finished-at="2026-12-02T19:39:41 EET" duration-ms="691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:41 EET" name="start" finished-at="2026-12-02T19:39:46 EET" duration-ms="5461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_89_addProductFromList()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:46 EET" name="SCRUM_89_addProductFromList" description="SCRUM-89 | User adds a product to cart from product list" finished-at="2026-12-02T19:39:48 EET" duration-ms="1802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_89_addProductFromList -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:48 EET" name="finish" finished-at="2026-12-02T19:39:49 EET" duration-ms="513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:49 EET" name="start" finished-at="2026-12-02T19:39:54 EET" duration-ms="5663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_90_addProductFromDetailsWithQty()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:39:54 EET" name="SCRUM_90_addProductFromDetailsWithQty" description="SCRUM-90 | User adds a product to cart from product details page with quantity greater than 1" finished-at="2026-12-02T19:40:01 EET" duration-ms="6458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_90_addProductFromDetailsWithQty -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:01 EET" name="finish" finished-at="2026-12-02T19:40:01 EET" duration-ms="568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:01 EET" name="start" finished-at="2026-12-02T19:40:07 EET" duration-ms="5750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_91_addMultipleProductsAndCheckSessionPersistence()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:07 EET" name="SCRUM_91_addMultipleProductsAndCheckSessionPersistence" description="SCRUM-91 | User adds multiple products and checks cart persistence during session" finished-at="2026-12-02T19:40:11 EET" duration-ms="4067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_91_addMultipleProductsAndCheckSessionPersistence -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:11 EET" name="finish" finished-at="2026-12-02T19:40:12 EET" duration-ms="515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:12 EET" name="start" finished-at="2026-12-02T19:40:17 EET" duration-ms="5643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_92_updateQuantityToPositiveNumber()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:17 EET" name="SCRUM_92_updateQuantityToPositiveNumber" description="SCRUM-92 | User updates item quantity to a valid positive number" finished-at="2026-12-02T19:40:22 EET" duration-ms="5070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_92_updateQuantityToPositiveNumber -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:22 EET" name="finish" finished-at="2026-12-02T19:40:23 EET" duration-ms="530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:23 EET" name="start" finished-at="2026-12-02T19:40:29 EET" duration-ms="6098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_93_updateQuantityToMinimumBoundaryOne()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:29 EET" name="SCRUM_93_updateQuantityToMinimumBoundaryOne" description="SCRUM-93 | User updates item quantity to minimum valid boundary (1)" finished-at="2026-12-02T19:40:36 EET" duration-ms="6963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_93_updateQuantityToMinimumBoundaryOne -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:36 EET" name="finish" finished-at="2026-12-02T19:40:36 EET" duration-ms="537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:36 EET" name="start" finished-at="2026-12-02T19:40:42 EET" duration-ms="5561" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_94_updateQuantityToZeroRemovesItem()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:42 EET" name="SCRUM_94_updateQuantityToZeroRemovesItem" description="SCRUM-94 | User updates item quantity to 0 (boundary)" finished-at="2026-12-02T19:40:48 EET" duration-ms="5805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_94_updateQuantityToZeroRemovesItem -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:48 EET" name="finish" finished-at="2026-12-02T19:40:48 EET" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:48 EET" name="start" finished-at="2026-12-02T19:40:54 EET" duration-ms="5580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_95_updateQuantityNegativeNumber()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:54 EET" name="SCRUM_95_updateQuantityNegativeNumber" description="SCRUM-95 | User enters invalid item quantity (negative number)" finished-at="2026-12-02T19:40:59 EET" duration-ms="4665" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Item should stay in cart when negative quantity is entered expected [true] but found [false],
+Validation error should state quantity must be a positive number expected [true] but found [false],
+expected [(1)] but found [(0)]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Item should stay in cart when negative quantity is entered expected [true] but found [false],
+Validation error should state quantity must be a positive number expected [true] but found [false],
+expected [(1)] but found [(0)]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at test.ShoppingCartTest.SCRUM_95_updateQuantityNegativeNumber(ShoppingCartTest.java:149)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_95_updateQuantityNegativeNumber -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:59 EET" name="finish" finished-at="2026-12-02T19:40:59 EET" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:40:59 EET" name="start" finished-at="2026-12-02T19:41:05 EET" duration-ms="6124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_96_updateQuantityAlphabeticCharacters()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:05 EET" name="SCRUM_96_updateQuantityAlphabeticCharacters" description="SCRUM-96 | User enters invalid item quantity (alphabetic characters)" finished-at="2026-12-02T19:41:11 EET" duration-ms="5568" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Validation message should be displayed for non-numeric quantity expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Validation message should be displayed for non-numeric quantity expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at test.ShoppingCartTest.SCRUM_96_updateQuantityAlphabeticCharacters(ShoppingCartTest.java:170)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_96_updateQuantityAlphabeticCharacters -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:11 EET" name="finish" finished-at="2026-12-02T19:41:11 EET" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:11 EET" name="start" finished-at="2026-12-02T19:41:17 EET" duration-ms="5860" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_97_removeOneItemUsingCheckbox()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:17 EET" name="SCRUM_97_removeOneItemUsingCheckbox" description="SCRUM-97 | User removes one item using Remove checkbox while keeping another" finished-at="2026-12-02T19:41:23 EET" duration-ms="5777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_97_removeOneItemUsingCheckbox -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:23 EET" name="finish" finished-at="2026-12-02T19:41:24 EET" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:24 EET" name="start" finished-at="2026-12-02T19:41:30 EET" duration-ms="6014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_98_removeAllItemsUsingCheckbox()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:30 EET" name="SCRUM_98_removeAllItemsUsingCheckbox" description="SCRUM-98 | User removes all items using Remove checkbox" finished-at="2026-12-02T19:41:35 EET" duration-ms="5012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_98_removeAllItemsUsingCheckbox -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:35 EET" name="finish" finished-at="2026-12-02T19:41:35 EET" duration-ms="569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+        <test-method is-config="true" signature="start()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:35 EET" name="start" finished-at="2026-12-02T19:41:41 EET" duration-ms="6031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="SCRUM_99_changeQuantityAndCheckRemoveTogether()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:41 EET" name="SCRUM_99_changeQuantityAndCheckRemoveTogether" description="SCRUM-99 | User changes quantity and checks Remove checkbox for the same item" finished-at="2026-12-02T19:41:47 EET" duration-ms="5993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SCRUM_99_changeQuantityAndCheckRemoveTogether -->
+        <test-method is-config="true" signature="finish()[pri:0, instance:test.ShoppingCartTest@1e67a849]" started-at="2026-12-02T19:41:47 EET" name="finish" finished-at="2026-12-02T19:41:48 EET" duration-ms="585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finish -->
+      </class> <!-- test.ShoppingCartTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

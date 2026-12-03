@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 4 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
+              <span class="suite-name border-failed">Surefire suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Surefire_suite" class="navigator-link ">
+                    <span>[unset file name]</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Surefire_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Surefire_suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Surefire_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Surefire_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Surefire_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Surefire_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">26 methods, 4 failed,  2 skipped,  20 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods failed suite-Surefire_suite"> (hide)</a> <!-- hide-methods failed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods failed suite-Surefire_suite"> (show)</a> <!-- show-methods failed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Surefire_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_106_estimateShippingWithoutCountry">SCRUM_106_estimateShippingWithoutCountry</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_112_estimateShippingWithEmptyZip">SCRUM_112_estimateShippingWithEmptyZip</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_95_updateQuantityNegativeNumber">SCRUM_95_updateQuantityNegativeNumber</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_96_updateQuantityAlphabeticCharacters">SCRUM_96_updateQuantityAlphabeticCharacters</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Surefire_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods skipped suite-Surefire_suite"> (hide)</a> <!-- hide-methods skipped suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods skipped suite-Surefire_suite"> (show)</a> <!-- show-methods skipped suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Surefire_suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_100_applyValidCouponCode">SCRUM_100_applyValidCouponCode</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_103_applyValidGiftCardCode">SCRUM_103_applyValidGiftCardCode</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Surefire_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods passed suite-Surefire_suite"> (hide)</a> <!-- hide-methods passed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods passed suite-Surefire_suite"> (show)</a> <!-- show-methods passed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Surefire_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_101_applyInvalidCouponCode">SCRUM_101_applyInvalidCouponCode</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_102_submitEmptyCouponField">SCRUM_102_submitEmptyCouponField</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_104_applyInvalidGiftCardCode">SCRUM_104_applyInvalidGiftCardCode</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_105_estimateShippingValidLocation">SCRUM_105_estimateShippingValidLocation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_107_checkoutWithoutTermsOfService">SCRUM_107_checkoutWithoutTermsOfService</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_108_checkoutWithTermsAsLoggedInUser">SCRUM_108_checkoutWithTermsAsLoggedInUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_109_checkoutWithTermsAsGuestUser">SCRUM_109_checkoutWithTermsAsGuestUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_110_addSameProductTwice">SCRUM_110_addSameProductTwice</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_111_submitEmptyGiftCardField">SCRUM_111_submitEmptyGiftCardField</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_113_checkRemoveWithoutClickingUpdateCart">SCRUM_113_checkRemoveWithoutClickingUpdateCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_88_openEmptyShoppingCart">SCRUM_88_openEmptyShoppingCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_89_addProductFromList">SCRUM_89_addProductFromList</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_90_addProductFromDetailsWithQty">SCRUM_90_addProductFromDetailsWithQty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_91_addMultipleProductsAndCheckSessionPersistence">SCRUM_91_addMultipleProductsAndCheckSessionPersistence</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_92_updateQuantityToPositiveNumber">SCRUM_92_updateQuantityToPositiveNumber</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_93_updateQuantityToMinimumBoundaryOne">SCRUM_93_updateQuantityToMinimumBoundaryOne</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_94_updateQuantityToZeroRemovesItem">SCRUM_94_updateQuantityToZeroRemovesItem</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_97_removeOneItemUsingCheckbox">SCRUM_97_removeOneItemUsingCheckbox</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_98_removeAllItemsUsingCheckbox">SCRUM_98_removeAllItemsUsingCheckbox</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.ShoppingCartTest" class="method navigator-link" hash-for-method="SCRUM_99_changeQuantityAndCheckRemoveTogether">SCRUM_99_changeQuantityAndCheckRemoveTogether</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Surefire_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.ShoppingCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_106_estimateShippingWithoutCountry">
+                  </a> <!-- SCRUM_106_estimateShippingWithoutCountry -->
+                  <span class="method-name">SCRUM_106_estimateShippingWithoutCountry</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Validation error should ask the user to select a Country expected [true] but found [false],
+	No shipping options should be displayed when Country is unselected expected [0] but found [4]
+	at test.ShoppingCartTest.SCRUM_106_estimateShippingWithoutCountry(ShoppingCartTest.java:349)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCRUM-106 | User estimates shipping without selecting a Country)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_112_estimateShippingWithEmptyZip">
+                  </a> <!-- SCRUM_112_estimateShippingWithEmptyZip -->
+                  <span class="method-name">SCRUM_112_estimateShippingWithEmptyZip</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Validation error should ask the user to enter a ZIP / postal code expected [true] but found [false],
+	No shipping options should be displayed when ZIP is empty expected [0] but found [4]
+	at test.ShoppingCartTest.SCRUM_112_estimateShippingWithEmptyZip(ShoppingCartTest.java:460)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCRUM-112 | User estimates shipping with Country selected and empty ZIP code)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_95_updateQuantityNegativeNumber">
+                  </a> <!-- SCRUM_95_updateQuantityNegativeNumber -->
+                  <span class="method-name">SCRUM_95_updateQuantityNegativeNumber</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Item should stay in cart when negative quantity is entered expected [true] but found [false],
+	Validation error should state quantity must be a positive number expected [true] but found [false],
+	expected [(1)] but found [(0)]
+	at test.ShoppingCartTest.SCRUM_95_updateQuantityNegativeNumber(ShoppingCartTest.java:149)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCRUM-95 | User enters invalid item quantity (negative number))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_96_updateQuantityAlphabeticCharacters">
+                  </a> <!-- SCRUM_96_updateQuantityAlphabeticCharacters -->
+                  <span class="method-name">SCRUM_96_updateQuantityAlphabeticCharacters</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Validation message should be displayed for non-numeric quantity expected [true] but found [false]
+	at test.ShoppingCartTest.SCRUM_96_updateQuantityAlphabeticCharacters(ShoppingCartTest.java:170)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCRUM-96 | User enters invalid item quantity (alphabetic characters))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">test.ShoppingCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_100_applyValidCouponCode">
+                  </a> <!-- SCRUM_100_applyValidCouponCode -->
+                  <span class="method-name">SCRUM_100_applyValidCouponCode</span>
+                  <div class="stack-trace">org.testng.SkipException: Blocked: No public active discount coupon code is available on DemoWebShop
+	at test.ShoppingCartTest.SCRUM_100_applyValidCouponCode(ShoppingCartTest.java:232)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCRUM-100 | User applies a valid discount coupon code)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_103_applyValidGiftCardCode">
+                  </a> <!-- SCRUM_103_applyValidGiftCardCode -->
+                  <span class="method-name">SCRUM_103_applyValidGiftCardCode</span>
+                  <div class="stack-trace">org.testng.SkipException: Blocked: No public active gift card code is available on DemoWebShop
+	at test.ShoppingCartTest.SCRUM_103_applyValidGiftCardCode(ShoppingCartTest.java:282)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(SCRUM-103 | User applies a valid gift card code)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-skipped -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.ShoppingCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_101_applyInvalidCouponCode">
+                  </a> <!-- SCRUM_101_applyInvalidCouponCode -->
+                  <span class="method-name">SCRUM_101_applyInvalidCouponCode</span>
+                  <em>
+(SCRUM-101 | User enters an invalid discount coupon code)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_102_submitEmptyCouponField">
+                  </a> <!-- SCRUM_102_submitEmptyCouponField -->
+                  <span class="method-name">SCRUM_102_submitEmptyCouponField</span>
+                  <em>
+(SCRUM-102 | User submits empty discount coupon field)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_104_applyInvalidGiftCardCode">
+                  </a> <!-- SCRUM_104_applyInvalidGiftCardCode -->
+                  <span class="method-name">SCRUM_104_applyInvalidGiftCardCode</span>
+                  <em>
+(SCRUM-104 | User enters an invalid gift card code)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_105_estimateShippingValidLocation">
+                  </a> <!-- SCRUM_105_estimateShippingValidLocation -->
+                  <span class="method-name">SCRUM_105_estimateShippingValidLocation</span>
+                  <em>
+(SCRUM-105 | User estimates shipping with valid Country, State, and ZIP code)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_107_checkoutWithoutTermsOfService">
+                  </a> <!-- SCRUM_107_checkoutWithoutTermsOfService -->
+                  <span class="method-name">SCRUM_107_checkoutWithoutTermsOfService</span>
+                  <em>
+(SCRUM-107 | User clicks Checkout without accepting Terms of service)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_108_checkoutWithTermsAsLoggedInUser">
+                  </a> <!-- SCRUM_108_checkoutWithTermsAsLoggedInUser -->
+                  <span class="method-name">SCRUM_108_checkoutWithTermsAsLoggedInUser</span>
+                  <em>
+(SCRUM-108 | User clicks Checkout after accepting Terms of service as a logged-in user)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_109_checkoutWithTermsAsGuestUser">
+                  </a> <!-- SCRUM_109_checkoutWithTermsAsGuestUser -->
+                  <span class="method-name">SCRUM_109_checkoutWithTermsAsGuestUser</span>
+                  <em>
+(SCRUM-109 | User clicks Checkout after accepting Terms of service as a guest user)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_110_addSameProductTwice">
+                  </a> <!-- SCRUM_110_addSameProductTwice -->
+                  <span class="method-name">SCRUM_110_addSameProductTwice</span>
+                  <em>
+(SCRUM-110 | User adds the same product to cart again)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_111_submitEmptyGiftCardField">
+                  </a> <!-- SCRUM_111_submitEmptyGiftCardField -->
+                  <span class="method-name">SCRUM_111_submitEmptyGiftCardField</span>
+                  <em>
+(SCRUM-111 | User submits empty Gift Cards field)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_113_checkRemoveWithoutClickingUpdateCart">
+                  </a> <!-- SCRUM_113_checkRemoveWithoutClickingUpdateCart -->
+                  <span class="method-name">SCRUM_113_checkRemoveWithoutClickingUpdateCart</span>
+                  <em>
+(SCRUM-113 | User checks Remove checkbox without clicking Update shopping cart)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_88_openEmptyShoppingCart">
+                  </a> <!-- SCRUM_88_openEmptyShoppingCart -->
+                  <span class="method-name">SCRUM_88_openEmptyShoppingCart</span>
+                  <em>
+(SCRUM-88 | User opens shopping cart when cart is empty)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_89_addProductFromList">
+                  </a> <!-- SCRUM_89_addProductFromList -->
+                  <span class="method-name">SCRUM_89_addProductFromList</span>
+                  <em>
+(SCRUM-89 | User adds a product to cart from product list)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_90_addProductFromDetailsWithQty">
+                  </a> <!-- SCRUM_90_addProductFromDetailsWithQty -->
+                  <span class="method-name">SCRUM_90_addProductFromDetailsWithQty</span>
+                  <em>
+(SCRUM-90 | User adds a product to cart from product details page with quantity greater than 1)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_91_addMultipleProductsAndCheckSessionPersistence">
+                  </a> <!-- SCRUM_91_addMultipleProductsAndCheckSessionPersistence -->
+                  <span class="method-name">SCRUM_91_addMultipleProductsAndCheckSessionPersistence</span>
+                  <em>
+(SCRUM-91 | User adds multiple products and checks cart persistence during session)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_92_updateQuantityToPositiveNumber">
+                  </a> <!-- SCRUM_92_updateQuantityToPositiveNumber -->
+                  <span class="method-name">SCRUM_92_updateQuantityToPositiveNumber</span>
+                  <em>
+(SCRUM-92 | User updates item quantity to a valid positive number)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_93_updateQuantityToMinimumBoundaryOne">
+                  </a> <!-- SCRUM_93_updateQuantityToMinimumBoundaryOne -->
+                  <span class="method-name">SCRUM_93_updateQuantityToMinimumBoundaryOne</span>
+                  <em>
+(SCRUM-93 | User updates item quantity to minimum valid boundary (1))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_94_updateQuantityToZeroRemovesItem">
+                  </a> <!-- SCRUM_94_updateQuantityToZeroRemovesItem -->
+                  <span class="method-name">SCRUM_94_updateQuantityToZeroRemovesItem</span>
+                  <em>
+(SCRUM-94 | User updates item quantity to 0 (boundary))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_97_removeOneItemUsingCheckbox">
+                  </a> <!-- SCRUM_97_removeOneItemUsingCheckbox -->
+                  <span class="method-name">SCRUM_97_removeOneItemUsingCheckbox</span>
+                  <em>
+(SCRUM-97 | User removes one item using Remove checkbox while keeping another)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_98_removeAllItemsUsingCheckbox">
+                  </a> <!-- SCRUM_98_removeAllItemsUsingCheckbox -->
+                  <span class="method-name">SCRUM_98_removeAllItemsUsingCheckbox</span>
+                  <em>
+(SCRUM-98 | User removes all items using Remove checkbox)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SCRUM_99_changeQuantityAndCheckRemoveTogether">
+                  </a> <!-- SCRUM_99_changeQuantityAndCheckRemoveTogether -->
+                  <span class="method-name">SCRUM_99_changeQuantityAndCheckRemoveTogether</span>
+                  <em>
+(SCRUM-99 | User changes quantity and checks Remove checkbox for the same item)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+        </div> <!-- panel Surefire_suite -->
+        <div panel-name="test-xml-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.ShoppingCartTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Surefire test --&gt;
+&lt;/suite&gt; &lt;!-- Surefire suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Surefire test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Surefire_suite');
+function tableData_Surefire_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(26);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'SCRUM_108_checkoutWithTermsAsLoggedInUser')
+data.setCell(0, 2, 'test.ShoppingCartTest')
+data.setCell(0, 3, 9603);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'SCRUM_93_updateQuantityToMinimumBoundaryOne')
+data.setCell(1, 2, 'test.ShoppingCartTest')
+data.setCell(1, 3, 6963);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'SCRUM_90_addProductFromDetailsWithQty')
+data.setCell(2, 2, 'test.ShoppingCartTest')
+data.setCell(2, 3, 6458);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'SCRUM_105_estimateShippingValidLocation')
+data.setCell(3, 2, 'test.ShoppingCartTest')
+data.setCell(3, 3, 6319);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'SCRUM_99_changeQuantityAndCheckRemoveTogether')
+data.setCell(4, 2, 'test.ShoppingCartTest')
+data.setCell(4, 3, 5993);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'SCRUM_94_updateQuantityToZeroRemovesItem')
+data.setCell(5, 2, 'test.ShoppingCartTest')
+data.setCell(5, 3, 5805);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'SCRUM_112_estimateShippingWithEmptyZip')
+data.setCell(6, 2, 'test.ShoppingCartTest')
+data.setCell(6, 3, 5779);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'SCRUM_97_removeOneItemUsingCheckbox')
+data.setCell(7, 2, 'test.ShoppingCartTest')
+data.setCell(7, 3, 5777);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'SCRUM_104_applyInvalidGiftCardCode')
+data.setCell(8, 2, 'test.ShoppingCartTest')
+data.setCell(8, 3, 5721);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'SCRUM_113_checkRemoveWithoutClickingUpdateCart')
+data.setCell(9, 2, 'test.ShoppingCartTest')
+data.setCell(9, 3, 5625);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'SCRUM_96_updateQuantityAlphabeticCharacters')
+data.setCell(10, 2, 'test.ShoppingCartTest')
+data.setCell(10, 3, 5568);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'SCRUM_106_estimateShippingWithoutCountry')
+data.setCell(11, 2, 'test.ShoppingCartTest')
+data.setCell(11, 3, 5226);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'SCRUM_101_applyInvalidCouponCode')
+data.setCell(12, 2, 'test.ShoppingCartTest')
+data.setCell(12, 3, 5162);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'SCRUM_102_submitEmptyCouponField')
+data.setCell(13, 2, 'test.ShoppingCartTest')
+data.setCell(13, 3, 5118);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'SCRUM_92_updateQuantityToPositiveNumber')
+data.setCell(14, 2, 'test.ShoppingCartTest')
+data.setCell(14, 3, 5070);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'SCRUM_98_removeAllItemsUsingCheckbox')
+data.setCell(15, 2, 'test.ShoppingCartTest')
+data.setCell(15, 3, 5012);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'SCRUM_109_checkoutWithTermsAsGuestUser')
+data.setCell(16, 2, 'test.ShoppingCartTest')
+data.setCell(16, 3, 4935);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'SCRUM_111_submitEmptyGiftCardField')
+data.setCell(17, 2, 'test.ShoppingCartTest')
+data.setCell(17, 3, 4784);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'SCRUM_110_addSameProductTwice')
+data.setCell(18, 2, 'test.ShoppingCartTest')
+data.setCell(18, 3, 4698);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'SCRUM_95_updateQuantityNegativeNumber')
+data.setCell(19, 2, 'test.ShoppingCartTest')
+data.setCell(19, 3, 4665);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'SCRUM_107_checkoutWithoutTermsOfService')
+data.setCell(20, 2, 'test.ShoppingCartTest')
+data.setCell(20, 3, 4463);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'SCRUM_91_addMultipleProductsAndCheckSessionPersistence')
+data.setCell(21, 2, 'test.ShoppingCartTest')
+data.setCell(21, 3, 4067);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'SCRUM_89_addProductFromList')
+data.setCell(22, 2, 'test.ShoppingCartTest')
+data.setCell(22, 3, 1802);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'SCRUM_88_openEmptyShoppingCart')
+data.setCell(23, 2, 'test.ShoppingCartTest')
+data.setCell(23, 3, 886);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'SCRUM_100_applyValidCouponCode')
+data.setCell(24, 2, 'test.ShoppingCartTest')
+data.setCell(24, 3, 5);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'SCRUM_103_applyValidGiftCardCode')
+data.setCell(25, 2, 'test.ShoppingCartTest')
+data.setCell(25, 3, 1);
+window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+              <div id="times-div-Surefire_suite">
+              </div> <!-- times-div-Surefire_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.ShoppingCartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_100_applyValidCouponCode</span>
+                <span class="method-start">7885 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">7896 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">8429 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_101_applyInvalidCouponCode</span>
+                <span class="method-start">14382 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">19545 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">20127 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_102_submitEmptyCouponField</span>
+                <span class="method-start">25789 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">30909 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">31488 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_103_applyValidGiftCardCode</span>
+                <span class="method-start">37208 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">37210 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">37718 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_104_applyInvalidGiftCardCode</span>
+                <span class="method-start">43448 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">49169 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">49781 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_105_estimateShippingValidLocation</span>
+                <span class="method-start">55275 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">61595 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">62196 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">SCRUM_106_estimateShippingWithoutCountry</span>
+                <span class="method-start">68165 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">73394 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">73955 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_107_checkoutWithoutTermsOfService</span>
+                <span class="method-start">80452 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">84916 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">85495 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_108_checkoutWithTermsAsLoggedInUser</span>
+                <span class="method-start">91479 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">101083 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">103224 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_109_checkoutWithTermsAsGuestUser</span>
+                <span class="method-start">109275 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">114211 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">114801 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_110_addSameProductTwice</span>
+                <span class="method-start">120660 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">125358 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">125957 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_111_submitEmptyGiftCardField</span>
+                <span class="method-start">131600 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">136384 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">136949 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">SCRUM_112_estimateShippingWithEmptyZip</span>
+                <span class="method-start">142541 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">148321 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">148893 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_113_checkRemoveWithoutClickingUpdateCart</span>
+                <span class="method-start">154464 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">160089 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">160682 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_88_openEmptyShoppingCart</span>
+                <span class="method-start">166067 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">166953 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">167645 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_89_addProductFromList</span>
+                <span class="method-start">173106 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">174909 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">175422 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_90_addProductFromDetailsWithQty</span>
+                <span class="method-start">181085 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">187544 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">188113 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_91_addMultipleProductsAndCheckSessionPersistence</span>
+                <span class="method-start">193863 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">197931 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">198446 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_92_updateQuantityToPositiveNumber</span>
+                <span class="method-start">204089 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">209160 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">209690 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_93_updateQuantityToMinimumBoundaryOne</span>
+                <span class="method-start">215789 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">222754 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">223292 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_94_updateQuantityToZeroRemovesItem</span>
+                <span class="method-start">228854 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">234660 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">235250 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">SCRUM_95_updateQuantityNegativeNumber</span>
+                <span class="method-start">240830 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">245496 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">246072 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">SCRUM_96_updateQuantityAlphabeticCharacters</span>
+                <span class="method-start">252197 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">257766 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">258300 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_97_removeOneItemUsingCheckbox</span>
+                <span class="method-start">264160 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">269937 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">270495 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_98_removeAllItemsUsingCheckbox</span>
+                <span class="method-start">276509 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">281521 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">start</span>
+                <span class="method-start">282091 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SCRUM_99_changeQuantityAndCheckRemoveTogether</span>
+                <span class="method-start">288123 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">finish</span>
+                <span class="method-start">294117 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

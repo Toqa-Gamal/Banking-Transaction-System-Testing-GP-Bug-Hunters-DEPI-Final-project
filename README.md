@@ -250,7 +250,7 @@ Official DEPI submission milestones (not verified actual start or completion dat
 
 ## Final Deliverables
 
-[Download the final deliverables archive]([Final_Deliverables-20261210T203450Z-1-001.zip](https://drive.google.com/drive/folders/1poPkpFA8742qxORsfvwbAm3exS60jgoT)).
+[Download the final deliverables archive]((https://drive.google.com/drive/folders/1poPkpFA8742qxORsfvwbAm3exS60jgoT)).
 
 The final documentation package prepared by the team includes the project report, presentation, project infographic, team contributions and project timeline. The archive is currently the available link on the main branch.
 
